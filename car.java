@@ -1,15 +1,15 @@
 public class car {
     public int id;
-    public String brand;
+    public String brend;
     public String model;
     public int year;
     public String color;
     public int price;
     public String registrationnumber;
 
-    public car(int id, String brand, String model, int year, String color, int price, String registrationnumber){
+    public car(int id, String brend, String model, int year, String color, int price, String registrationnumber){
     this.id = id;
-    this.brand = brand;
+    this.brend = brend;
     this.model = model;
     this.year = year;
     this.color = color;
@@ -19,8 +19,8 @@ public class car {
     public int getid() { return id; }
     public void setid(int id) { this.id = id; }
 
-    public String getbrand() { return brand; }
-    public void setbrand(String brand) { this.brand = brand; }
+    public String getbrend() { return brend; }
+    public void setbrand(String brend) { this.brend = brend; }
 
     public String getmodel() { return model; }
     public void setmodel(String model) { this.model = model; }
@@ -37,3 +37,5 @@ public class car {
     public String getregistrationnumber() { return registrationnumber; }
     public void setregistrationnumber(String registrationnumber) { this.registrationnumber = registrationnumber; }
 }
+
+
