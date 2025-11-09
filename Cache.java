@@ -8,4 +8,11 @@ public class Cache<T> {
         this.maxSize = maxSize;
         this.items = new LinkedList<>();
     }
+    public void add(T item) {
+        items.addFirst(item);
+
+        if (items.size() > maxSize) {
+            items.removeLast();
+        }
+    }
 }
